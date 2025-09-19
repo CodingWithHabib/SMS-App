@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:ads="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@android:color/white"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Saved number display -->
+    <TextView
+        android:id="@+id/tvSavedNumber"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/sending_to"
+        android:textSize="16sp"
+        android:visibility="gone"
+        android:padding="8dp"
+        android:textStyle="bold" />
+
+    <!-- Phone number input -->
+    <EditText
+        android:id="@+id/etPhone"
+        android:hint="@string/enter_phone_number"
+        android:inputType="phone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <!-- Set number button -->
+    <Button
+        android:id="@+id/btnSetNumber"
+        android:text="Set Number"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/black"
+        android:layout_marginTop="6dp" />
+
+    <!-- Change number button -->
+    <Button
+        android:id="@+id/btnChangeNumber"
+        android:text="Change Number"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:visibility="gone" />
+
+    <!-- Message input -->
+    <EditText
+        android:id="@+id/etMessage"
+        android:hint="@string/enter_message"
+        android:inputType="textMultiLine"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/black"
+        android:minHeight="60dp"
+        android:gravity="top" />
+
+    <!-- Send button -->
+    <Button
+        android:id="@+id/btnSend"
+        android:text="@string/send_sms"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp" />
+
+    <!-- Chat area inside ScrollView -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:background="#F5F5F5"
+        android:layout_marginTop="10dp">
+
+        <LinearLayout
+            android:id="@+id/chatLayout"
+            android:orientation="vertical"
+            android:padding="8dp"
+            android:background="@android:color/holo_blue_dark"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+    </ScrollView>
+
+    <!-- 🔹 AdMob Banner Ad at Bottom -->
+    <com.google.android.gms.ads.AdView
+        android:id="@+id/adView"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        ads:adSize="BANNER"
+        ads:adUnitId="ca-app-pub-3940256099942544/6300978111"/> <!-- Test Banner ID -->
+
+</LinearLayout>
